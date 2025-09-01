@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato — Rafael Ribeiro Rodrigues</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <!-- Navegação principal -->
+  <nav class="nav container" aria-label="Navegação principal">
+    <a class="logo brand" href="index.html"><span class="dot" aria-hidden="true"></span>Rafael Rodrigues</a>
+    <ul>
+      <li><a class="link" href="index.html">Início</a></li>
+      <li><a class="link" href="sobre.html">Sobre mim</a></li>
+      <li><a class="link" href="formacao.html">Formação</a></li>
+      <li><a class="link" href="portfolio.html">Portfólio</a></li>
+      <li><a class="link active" href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container section">
+  <!-- Conteúdo principal com formulário de contato -->
+  <h1>Contato</h1>
+  <p style="margin-top:8px; color: var(--muted)">
+    Formulário visual, com validação básica em JavaScript.
+  </p>
+  
+  <form class="form" id="contactForm" novalidate>
+    <div>
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required aria-required="true">
+    </div>
+    <div>
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required aria-required="true">
+    </div>
+    <div>
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" placeholder="Como posso ajudar?" required aria-required="true"></textarea>
+    </div>
+    <button class="btn" type="submit">Enviar</button>
+    <span class="kbd" id="formStatus" role="status" aria-live="polite"></span>
+  </form>
+</main>
+
+<!-- Rodapé -->
+<footer>
+  <div class="footer-inner container">
+    <small>© Rafael Ribeiro Rodrigues — 2025.</small>
+    <div class="links" aria-label="Redes sociais">
+      <a href="#" aria-label="GitHub">GitHub</a>
+      <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      <a href="#" aria-label="X/Twitter">X</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Script principal -->
+<script src="js/main.js" defer></script>
+</body>
+</html>
